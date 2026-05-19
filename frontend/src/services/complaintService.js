@@ -1,8 +1,10 @@
 import axios from "axios";
 
-const API = "http://localhost:5000/api/complaints";
+const API =
+  "https://ai-complaint-backend-kz28.onrender.com/api/complaints";
 
-const AI_API = "http://localhost:5000/api/ai";
+const AI_API =
+  "https://ai-complaint-backend-kz28.onrender.com/api/ai";
 
 
 // Get token dynamically

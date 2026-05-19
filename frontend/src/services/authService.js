@@ -1,10 +1,13 @@
 import axios from "axios";
 
-const AUTH_API = "http://localhost:5000/api/auth";
+const AUTH_API =
+  "https://ai-complaint-backend-kz28.onrender.com/api/auth";
 
 
 // Signup
-export const signupUser = async (userData) => {
+export const signupUser = async (
+  userData
+) => {
   const response = await axios.post(
     `${AUTH_API}/signup`,
     userData
@@ -15,7 +18,9 @@ export const signupUser = async (userData) => {
 
 
 // Login
-export const loginUser = async (userData) => {
+export const loginUser = async (
+  userData
+) => {
   const response = await axios.post(
     `${AUTH_API}/login`,
     userData
